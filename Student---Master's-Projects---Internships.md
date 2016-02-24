@@ -1,0 +1,3 @@
+- Implementation of Online Processing of X-ray Data on Graphic Card(s)
+ - Sebastian Cartier and Dr Bernd Schmitt
+ -  http://www.psi.ch/pa/offenestellen/0992
