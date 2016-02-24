@@ -16,14 +16,9 @@ KNIME is already installed so you can start it by typing ```Alt+F2``` (a Run App
 
 ## Updating to the latest Image Processing Extensions
 
-It might be necessary to uninstall the old version, before you can update to the newest
+This is needed if you are using KNIME for the first time or if you have a workflow load that has a __MISSING__ or red checkbox over a node.
 
-### Uninstalling the old version (should not be necessary for the D61.1 computers, but if you have installed KNIME yourself, you might want to try)
-
-1. Go to the Help menu Help->Install New Software...
-1. Click 'What is already installed'
-1. Select all that start with 'KNIME Image Processing'
-1. Click 'Uninstall'
+The following video walks you through the steps: https://www.youtube.com/watch?v=dk25pGQ4M-Q
 
 ### Installing the latest Image Processing Extensions
 
@@ -70,21 +65,6 @@ To fix this problem, follow these instructions:
 6. In KNIME, go to File -> Preferences; on the left panel, select "KNIME -> R".
 7. Paste the path you found before (in our case "/usr/pack/r-3.0.1-bs/amd64-debian-linux7.0/lib/R/") inside
    "Path to R Home" and click "Apply".
-
-## Setting Up Python
-### on D61.1 Machines
-Python is already installed, but needs additionally the ```protobuf``` and ```pandas``` packages to communicate with KNIME. These can be installed by typing the following lines on the command line (create a new terminal)
-```{bash}
-pip install pandas
-pip install protobuf
-```
-
-### On your local machine
-You can use an existing python installation if you prefer, but the easiest approach is installing the Anaconda python distribution from Continuum Analystics (https://store.continuum.io/cshop/anaconda/). This has many of the needed packages but is missing protobuf which you can install using the following command
-```
-pip install protobuf
-```
-You will also need to adjust the path so KNIME finds your anaconda python which on my Mac (Windows will be in a different path) is  ```/Users/$USERNAME/anaconda/bin/python``` (replace ```$USERNAME``` with your username or manually find it by typing ```which python``` in a new command window
 
 ## Installing Missing Extensions
 ### Question
