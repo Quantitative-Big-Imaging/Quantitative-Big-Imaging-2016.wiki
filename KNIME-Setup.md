@@ -37,6 +37,7 @@ To use all of the standard ImageJ plugins (from FIJI) you need to manually add t
 1. Download FIJI from this [site](http://fiji.sc/Downloads), we recommend the "Fiji continuous release" for the D61.1 machines, [the link](http://jenkins.imagej.net/job/Stable-Fiji/lastSuccessfulBuild/artifact/fiji-linux64.tar.gz)
 1. Extract the files and located the 'Plugins' folder
 1. Open KNIME
+1. Go to the Preferences->KNIME->Image Processing Plugin->ImageJ1 Preferences: [here](https://www.youtube.com/watch?v=3eiV537_7eo)
 1. Change the plugins folder from ```...plugins/org.knime.knip.imagej1_0.9.1.201501182101/plugins``` to the folder you have just extracted with FIJI.
 1. Now both FIJI and ImageJ1 Macro in KNIME have access to the same set of plugins
 
